@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kari Family | Staff Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow glow-one"></div>
+  <div class="bg-glow glow-two"></div>
+
+  <header class="nav container">
+    <a class="brand" href="index.html"><img class="brand-logo" src="logo.png" alt="Kari Family logo" /><span>KARI FAMILY</span></a>
+    <a class="nav-cta" href="index.html">Back to Website</a>
+  </header>
+
+  <main class="container admin-wrap">
+    <div id="loginPanel" class="admin-login glass">
+      <span class="eyebrow">STAFF ACCESS</span>
+      <h1>Admin Portal</h1>
+      <p>Enter the staff password to review applications.</p>
+      <input type="password" id="adminPassword" placeholder="Password" />
+      <button id="loginBtn" class="btn primary">Login</button>
+      <div id="loginMessage" class="form-message"></div>
+      <small>Default demo password: <b>kari123</b></small>
+    </div>
+
+    <section id="dashboard" class="dashboard hidden">
+      <div class="dashboard-header">
+        <div><span class="eyebrow">APPLICATION MANAGEMENT</span><h1>Staff Dashboard</h1></div>
+        <button id="logoutBtn" class="btn secondary">Logout</button>
+      </div>
+
+      <div class="admin-stats">
+        <div class="glass"><span>Total</span><strong id="totalCount">0</strong></div>
+        <div class="glass"><span>Pending</span><strong id="pendingCount">0</strong></div>
+        <div class="glass"><span>Accepted</span><strong id="acceptedCount">0</strong></div>
+        <div class="glass"><span>Rejected</span><strong id="rejectedCount">0</strong></div>
+      </div>
+
+      <div class="admin-tools glass">
+        <input id="searchInput" type="search" placeholder="Search Discord username..." />
+        <select id="statusFilter">
+          <option value="all">All statuses</option>
+          <option value="Pending">Pending</option>
+          <option value="Accepted">Accepted</option>
+          <option value="Rejected">Rejected</option>
+        </select>
+        <button id="clearBtn" class="btn danger">Clear All</button>
+      </div>
+
+      <div id="applicationList" class="application-list"></div>
+    </section>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>

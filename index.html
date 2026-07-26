@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Apply to join the Kari Family Discord gaming community." />
+  <title>Kari Family | Join Application</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow glow-one"></div>
+  <div class="bg-glow glow-two"></div>
+
+  <header class="nav container">
+    <a class="brand" href="#home">
+      <img class="brand-logo" src="logo.png" alt="Kari Family logo" />
+      <span>KARI FAMILY</span>
+    </a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#rules">Rules</a>
+      <a class="nav-cta" href="#apply">Apply Now</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero-banner">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <span class="eyebrow">SRI LANKAN GAMING COMMUNITY</span>
+          <h1>Enter the <span>Kari Family</span></h1>
+          <p>Find teammates, make friends, join voice chats, watch movies, and become part of a community built to play together.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#apply">Apply to Join</a>
+            <a class="btn secondary" href="#rules">View Rules</a>
+          </div>
+          <div class="stats">
+            <div><strong>24/7</strong><span>Community</span></div>
+            <div><strong>10+</strong><span>Game Channels</span></div>
+            <div><strong>100%</strong><span>Good Vibes</span></div>
+          </div>
+        </div>
+
+        <div class="hero-card glass">
+          <img class="hero-logo" src="logo.png" alt="Kari Family emblem" />
+          <div class="status-row"><span class="live-dot"></span> Applications Open</div>
+          <h3>Ready to join?</h3>
+          <p>Tell us a little about yourself so our staff can place you in the right channels and roles.</p>
+          <ul>
+            <li>Discord username and age</li>
+            <li>Games you usually play</li>
+            <li>Your active time and play style</li>
+            <li>Why you want to join</li>
+          </ul>
+        </div>
+      </div>
+      <div class="scroll-hint">SCROLL TO APPLY</div>
+    </section>
+
+    <section id="about" class="section container">
+      <div class="section-heading">
+        <span class="eyebrow">ABOUT US</span>
+        <h2>More than a Discord server</h2>
+        <p>Find teammates, make friends, join voice chats, watch movies, and enjoy community events.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card glass"><span>🎮</span><h3>Gaming Squads</h3><p>Valorant, GTA V, PUBG, CS2, Sons of the Forest and more.</p></article>
+        <article class="feature-card glass"><span>🎙️</span><h3>Active Voice Chats</h3><p>Friendly voice rooms for gaming, music, movies and casual chat.</p></article>
+        <article class="feature-card glass"><span>🏆</span><h3>Events & Roles</h3><p>Community activities, custom roles, ranks and special member rewards.</p></article>
+      </div>
+    </section>
+
+    <section id="rules" class="section container">
+      <div class="section-heading">
+        <span class="eyebrow">SERVER RULES</span>
+        <h2>Keep it friendly</h2>
+      </div>
+      <div class="rules-grid">
+        <div class="rule glass"><b>01</b><p>Respect all members and staff.</p></div>
+        <div class="rule glass"><b>02</b><p>No spam, scams, harassment or toxic behavior.</p></div>
+        <div class="rule glass"><b>03</b><p>Use the correct channels for each topic.</p></div>
+        <div class="rule glass"><b>04</b><p>No cheating tools, harmful links or illegal content.</p></div>
+      </div>
+    </section>
+
+    <section id="apply" class="section container application-section">
+      <div class="section-heading">
+        <span class="eyebrow">JOIN APPLICATION</span>
+        <h2>Tell us about yourself</h2>
+        <p>Fields marked with * are required.</p>
+      </div>
+
+      <form id="applicationForm" class="application-form glass">
+        <div class="form-grid">
+          <label>
+            <span>Discord Username *</span>
+            <input type="text" id="discordName" placeholder="example: Oshan_99" required maxlength="40" />
+          </label>
+          <label>
+            <span>Discord User ID</span>
+            <input type="text" id="discordId" placeholder="18–20 digit ID" inputmode="numeric" maxlength="20" />
+          </label>
+          <label>
+            <span>Age *</span>
+            <input type="number" id="age" min="13" max="80" placeholder="18" required />
+          </label>
+          <label>
+            <span>Country *</span>
+            <input type="text" id="country" value="Sri Lanka" required maxlength="40" />
+          </label>
+          <label>
+            <span>Active Time *</span>
+            <select id="activeTime" required>
+              <option value="">Select your active time</option>
+              <option>Morning</option>
+              <option>Afternoon</option>
+              <option>Evening</option>
+              <option>Late Night</option>
+              <option>Any Time</option>
+            </select>
+          </label>
+          <label>
+            <span>Microphone *</span>
+            <select id="microphone" required>
+              <option value="">Do you have a microphone?</option>
+              <option>Yes</option>
+              <option>No</option>
+              <option>Sometimes</option>
+            </select>
+          </label>
+        </div>
+
+        <fieldset>
+          <legend>Games You Play *</legend>
+          <div class="check-grid" id="gamesGroup">
+            <label><input type="checkbox" value="Valorant" /> Valorant</label>
+            <label><input type="checkbox" value="GTA V / FiveM" /> GTA V / FiveM</label>
+            <label><input type="checkbox" value="PUBG" /> PUBG</label>
+            <label><input type="checkbox" value="CS2" /> CS2</label>
+            <label><input type="checkbox" value="Minecraft" /> Minecraft</label>
+            <label><input type="checkbox" value="Sons of the Forest" /> Sons of the Forest</label>
+            <label><input type="checkbox" value="League of Legends" /> League of Legends</label>
+            <label><input type="checkbox" value="Other" /> Other</label>
+          </div>
+        </fieldset>
+
+        <div class="form-grid">
+          <label>
+            <span>Main Game / Rank</span>
+            <input type="text" id="mainGame" placeholder="Example: Valorant - Gold 2" maxlength="80" />
+          </label>
+          <label>
+            <span>Daily Play Time</span>
+            <select id="playTime">
+              <option>Less than 1 hour</option>
+              <option>1–2 hours</option>
+              <option>2–4 hours</option>
+              <option>4–6 hours</option>
+              <option>More than 6 hours</option>
+            </select>
+          </label>
+        </div>
+
+        <label>
+          <span>Why do you want to join Kari Family? *</span>
+          <textarea id="reason" rows="4" placeholder="Tell us why you want to join..." required maxlength="500"></textarea>
+        </label>
+
+        <label>
+          <span>Tell us something about yourself</span>
+          <textarea id="aboutYou" rows="4" placeholder="Your hobbies, gaming style, interests, etc." maxlength="500"></textarea>
+        </label>
+
+        <label class="terms">
+          <input type="checkbox" id="agree" required />
+          <span>I confirm that my details are correct and I agree to follow the server rules.</span>
+        </label>
+
+        <div id="formMessage" class="form-message" role="status"></div>
+        <button type="submit" class="btn primary submit-btn">Submit Application</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div><strong>KARI FAMILY</strong><p>Together stronger, unstoppable.</p></div>
+      <a href="admin.html">Staff Portal</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
